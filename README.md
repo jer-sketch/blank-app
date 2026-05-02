@@ -17,3 +17,9 @@ A simple Streamlit app template for you to modify!
    ```
    $ streamlit run streamlit_app.py
    ```
+
+## PDF to Excel feature
+
+- Upload a PDF file in the app
+- The app attempts to extract tables and writes them to separate Excel sheets
+- If no tables are found, it falls back to extracting page text into Excel
